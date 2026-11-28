@@ -4677,6 +4677,15 @@ one by one, then the mechanical fixes in one pass)
   terms), so scope comes from where a field asks (glossary and prior-art pages got their own document shapes);
   a recognised record is one node, so multi-node entries shrink; table rows cannot be recognised without their
   header.
+- Q79. One `written:` key; tables by their header. *Decided 2026-11-28* (Marquise's `content-models.md`, `shapes.md`,
+  `scope.md`, `writing.md`, `records.md`, `findings.md`, glossary, `getting-started.md`; Rivière's
+  `docs-site-as-shapes.md`; `conformance/`; the site): the user asked whether compact and written were the same
+  thing; they were one mechanism with two keys, so `compact:` is merged into `written:`, a list of forms (`match`,
+  `template`, `key`, `header`), the container deciding where they are tried (`match: track` at a position,
+  `recognise:` anywhere); tables are recognised by their header, with column aliases (also in `column:`), rows no
+  longer alone; the guide says to recognise a shape only where it occurs; a tag of a shape with only `written:`
+  reads its one node by its forms, and a form's members must be the shape's own. Size 112; 36; 39. The site reads
+  all 93 rows of the finding catalogue: the generated catalogue both cold authors asked for.
 
 **The outside review** (section 21)
 
