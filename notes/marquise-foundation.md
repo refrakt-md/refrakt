@@ -4663,6 +4663,20 @@ one by one, then the mechanical fixes in one pass)
   `other: keep` is allowed. The guide uses `documents`; the suite has 64 decided cases; the site validates again.
   Also the docs' status markers now have one form (`**Decided** (date).`, `**Leaning.**`, `**Open:**`,
   `**Revised** (date).`), 209 rewritten, and `getting-started.md` gained "Writing your first shapes".
+- Q78. Recognisers: shapes found by their look. *Decided 2026-11-28* (Marquise's `content-models.md`, `shapes.md`,
+  `records.md`, `rendering.md`, `writing.md`, `trust.md`, `configuration.md`, `findings.md`, `scope.md`, glossary,
+  `prior-art.md`, `getting-started.md`; `conformance/recognisers/`; the site), from the second cold author's finding
+  that tagging (245 tags), not writing shapes, was the cost. A shape declares `written:` (node types and a
+  template, optional `key`), generalising `compact`'s read half; a block field opts in with `recognise:`; within it
+  each node is tried in order, the first whole-node fit becomes a record in the field's `shapes`, the rest stays
+  prose; blocks only (inline later); plain containers searched, nested shapes not; silent non-fit, **claims
+  deferred** as additive at the user's suggestion; `recognise-overlap` at load; keyed addresses; renders as the
+  original element with `data-shape`; written back through the form after 1.0; 1.0 tier, `recogniseLimit`. The
+  site dropped every tag (its files now identical to the docs) and types 268 statuses (all list items included),
+  68 terms, 11 prior-art entries. Lessons: recognising everything everywhere misread (bold-led paragraphs as
+  terms), so scope comes from where a field asks (glossary and prior-art pages got their own document shapes);
+  a recognised record is one node, so multi-node entries shrink; table rows cannot be recognised without their
+  header.
 
 **The outside review** (section 21)
 
