@@ -4650,6 +4650,19 @@ one by one, then the mechanical fixes in one pass)
   (date).`, `**Leaning.**`, `**Open:**`), the 143 inline markers rewritten; (4) a one-page "Writing your first
   shapes" section in `getting-started.md`, with the next cold author's reading counted. Fences as checked examples
   are a 2b host check; the template edge questions become conformance cases.
+- Q77. Seven authoring decisions from the guide. *Decided 2026-11-28* (Marquise's `configuration.md`, `shapes.md`,
+  `trust.md`, `validation.md`, `content-models.md`, `records.md`, `findings.md`, `scope.md`, `getting-started.md`;
+  `conformance/`): (1) `documents` maps globs to document shapes, first match wins, `shape:` overriding in trusted
+  mode, `allow` for untrusted; (2) an example in a document shape's file holds a whole document, frontmatter
+  between `---` lines; (3) lines: a frontmatter finding its key's line, a missing key the opening `---` or line
+  1, a missing field where a `set` would put it; (4) table cells default to `as: inline`, inline template members
+  are rich text; (5) `shape-invalid` for documents at the empty address, no record; (6) templates: a failed typed
+  placeholder is `content-type-invalid` (new) and the template still fits, captures need a character, inline marks
+  are structure, a placeholder stops at the first place the next literal could start, enums are case-sensitive with
+  a close-match fix, a literal space matches any whitespace and captures are trimmed; (7) `split` with only
+  `other: keep` is allowed. The guide uses `documents`; the suite has 64 decided cases; the site validates again.
+  Also the docs' status markers now have one form (`**Decided** (date).`, `**Leaning.**`, `**Open:**`,
+  `**Revised** (date).`), 209 rewritten, and `getting-started.md` gained "Writing your first shapes".
 
 **The outside review** (section 21)
 
