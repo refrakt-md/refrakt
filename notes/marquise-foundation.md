@@ -4686,6 +4686,20 @@ one by one, then the mechanical fixes in one pass)
   longer alone; the guide says to recognise a shape only where it occurs; a tag of a shape with only `written:`
   reads its one node by its forms, and a form's members must be the shape's own. Size 112; 36; 39. The site reads
   all 93 rows of the finding catalogue: the generated catalogue both cold authors asked for.
+- Q80. The simplification review. *Decided 2026-11-29* (both repositories; `notes/marquise-review-simplification-2026-11-28.md`:
+  57 custom mechanisms, 15 small languages a user must learn, 12 of them ours). Fixes: `documents` an ordered
+  array with picomatch globs named once; SARIF fixes as descriptions until edits exist; `WorkspaceEdit` with
+  repository-relative paths and a separate `binary` member; JCS stated once. Merges: one path grammar (a step a
+  name or a quoted key, brackets a position or a key, each use adding only its extension; addresses lose
+  `[field="value"]`); one durations table and parser, CEL keeping its own `duration()` (`days()` gone); `$` meaning
+  "not a field of the record", with one CEL rule and `$this` as `self`; one plugin object for both layers, as Vite's
+  on Rollup's, `peers` ranges instead of `pluginApi`; extension data under one bare name; the authoring grammar in
+  the shape file's own keys; one slug rule, heading anchors by `github-slugger`; SHA-256 for every hash, git blob
+  ids only as cache keys; `refs` and `links` defined in one place; JSON Lines. Swaps: SARIF `region` and
+  `baselineState`; the GNU error line; RFC 7386 for patches and `extends`; the kit manifest in `package.json`;
+  Standard Schema's `input`/`output` with `target` (verified against `@standard-schema/spec` 1.1.0); citations of
+  VS Code's language configuration, CURIEs, DOM `dataset`, JSON Schema `format`, CEL namespaced functions. Open:
+  whether `selects` joins the `marquise` CEL namespace.
 
 **The outside review** (section 21)
 
