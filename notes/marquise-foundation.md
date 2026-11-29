@@ -4700,6 +4700,18 @@ one by one, then the mechanical fixes in one pass)
   Standard Schema's `input`/`output` with `target` (verified against `@standard-schema/spec` 1.1.0); citations of
   VS Code's language configuration, CURIEs, DOM `dataset`, JSON Schema `format`, CEL namespaced functions. Open:
   whether `selects` joins the `marquise` CEL namespace.
+- Q81. Code structure before building. *Decided 2026-11-29* (both repositories' `CLAUDE.md`, `CONTRIBUTING.md`,
+  quality gates; Marquise's `api.md`), from `notes/marquise-review-code-structure-2026-11-29.md`: refrakt's packages
+  are clean, their insides not (25 functions over 200 lines, 39 over complexity 30; the same job rewritten and
+  drifted: 6 slugs, 5 edit distances, 3 frontmatter parsers, 7+ config readers), from features added in place, a
+  module written as one function, and one stage doing every job. Adopted: modules along the designed seams with a
+  dependency table; one implementation per shared primitive, exported from `marquise/extend`; the content model as
+  data plus an interpreter; small pure stages with one context object; gates from the first commit (Biome: functions
+  ≤ 60 lines, cognitive complexity ≤ 15, ≤ 4 parameters, files ≤ 400 lines, no `any`, restricted imports;
+  dependency-cruiser with cycles as errors; jscpd at 1%; export caps; a one-implementation check; an exemptions list
+  that can only shrink, the throwaway runners exempt). CI runs them as a Quality workflow, passing in both. The
+  user asked not to create refrakt work items yet; the extraction plan (split first in refrakt, then move,
+  rewriting the newer parts against the suite) stays in the review.
 
 **The outside review** (section 21)
 
