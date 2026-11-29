@@ -4712,6 +4712,15 @@ one by one, then the mechanical fixes in one pass)
   that can only shrink, the throwaway runners exempt). CI runs them as a Quality workflow, passing in both. The
   user asked not to create refrakt work items yet; the extraction plan (split first in refrakt, then move,
   rewriting the newer parts against the suite) stays in the review.
+- Q82. The snapshot spike. *Decided 2026-11-29* (Rivière's `corpus.md`, `spikes/snapshot/`): full phase-2
+  recomputation meets every target at 10,000 documents (keystroke 73 ms median, 96 ms p95; warm 0.67 s; cold 4.3 s;
+  27 MB heap) only after avoiding per-entity allocation (the naive version missed by about 40%), and misses at
+  50,000 (547 ms keystroke). Decided: full recomputation stays for the first release; per-entity allocation is
+  ruled out as a requirement; the benchmark gates CI on the keystroke p95 at 10,000; the next step for larger
+  corpora (identity-stable edits re-resolve one file and patch inverses, measured 23 and 119 ms and equal to a full
+  rebuild on 100 edits; tree and closure reused) is decided and built when a consumer reaches that size; rules and
+  computed values stay fully recomputed; phase-1 levers at 50,000 noted. Mentions dominate resolution, one more
+  reason inferred mentions stay opt-in.
 
 **The outside review** (section 21)
 
