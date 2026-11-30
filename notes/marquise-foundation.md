@@ -4730,6 +4730,20 @@ one by one, then the mechanical fixes in one pass)
   explicit); `write-overlap` by address; verification once per batch, a failed batch refused whole; two pairing
   refinements and a corrected table-cell note in `syntax.md`; the addresses exit test passes for structural
   addresses, field addresses and the JSON Pointer and Standard Schema agreement staying open; step 4 run.
+- Q84. The third cold author, and what it changed. *Decided 2026-11-30* (Marquise's `content-models.md`,
+  `findings.md`, `records.md`, `rendering.md`, `scope.md`, glossary, `getting-started.md`; `conformance/`; the
+  site): starting from the guide, a third author read about 1,221 lines (against about 2,000 and 1,760), changed
+  no page, and typed 310 statuses, all 78 terms, 11 prior-art entries and 94 finding rows with 8 shapes of 74 lines;
+  its main cost was checking by hand, since a misread node gave no finding. Decided: (1) claims, a written prefix
+  of the form's template (several parts allowed, not ending in an optional group), `recognise-mismatch` when the
+  claim fits and the form does not, `recognise-close` only when correcting the near-miss makes the whole form fit,
+  tables claimed by their header so rows are reported, never dropped, the first fitting claim deciding without
+  falling through, overlap checked at load; (2) a recognised item keeps its whole item as `body`, and a paragraph
+  or heading form takes following blocks with `then:`, stopping at the next claim, recognition continuing inside;
+  (3) template groups are all or nothing with a bounded retreat, nested inside out, failures naming the furthest
+  point reached, revising the 2026-11-28 rule inside groups. The real docs surfaced two catalogue rows with prose
+  severities and a lead-in one letter from `Leaning`, all fixed. The site now reads 336 statuses (158 dated, 7
+  revised), 99 finding rows and the prior-art lists, with only the acknowledged overlap as a finding.
 
 **The outside review** (section 21)
 
