@@ -4756,6 +4756,18 @@ one by one, then the mechanical fixes in one pass)
   glossary terms, views of open and leaning pages), a cost too high, and a contradiction in `shape:`; its proposals
   (settle `shape:`, paths' base, the `marquise` generator's options, ids for recognised records, a checked catalogue,
   copied pages, a one-page guide) await decision.
+- Q86. Rivière's first cold author, settled in part. *Decided 2026-11-30* (Rivière's `corpus.md`, `configuration.md`,
+  `references.md`, `plugins.md`, `findings.md`, `scope.md`, glossary, worked pages; Marquise's `configuration.md`,
+  `shapes.md`, `getting-started.md`; `site-corpus/`; both suites): (1) a file's document shape comes only from
+  Marquise's `documents` mapping, written under Rivière's `marquise:`; collections collect instances of their shape
+  (a document shape's instance being the document), `include` is optional and `shape:` may be a list;
+  `collection-empty`; the 2026-11-27 host-mapping sentence revised; (2) relative paths in a configuration file are
+  relative to its directory, the API's to `root`; `marquise.shapes` is how a corpus adds rules to shapes it does not
+  own; (3) a generator's options sit in its `generate` object, a string when it has none; the `marquise`
+  generator's five concrete shapes are named; (4) the finding catalogue is checked by references: each row's `name`
+  a typed reference to the generated findings, the inverse finding each its row; and, added by the agent and
+  approved with the batch, the wider search for `ref-wrong-target` leaves out the entity holding the reference.
+  Kept open: which shape `create` gives a new file in a list collection.
 
 **The outside review** (section 21)
 
