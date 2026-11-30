@@ -4789,6 +4789,18 @@ one by one, then the mechanical fixes in one pass)
   and a loader `root`; a folder's index file takes the folder's id (`index` at a template's root); one name per
   meaning (`@riviere-md/marquise#finding`, `finding-row`); one six-month stale threshold in examples; `shape:`
   optional on a generated collection; a finding on a fileless entity prints its qualified id.
+- Q89. The threat model, and Markdoc's parser. *2026-11-30* (`notes/marquise-review-threat-model-2026-11-30.md`;
+  both repositories' runners and spikes; Marquise's `conformance/hostile/`): the review found, among others, a parser
+  hang, a silent drop past nesting 100, a local sink trusting files in the working tree, unbounded ids and paths, a
+  write policy judging requests not effects, weak review markers, unchecked conditional branches, CEL without a cost
+  model, agent injection and identity steering. Verified here: Markdoc 0.5.4 and 0.5.10 (refrakt's) bundle
+  markdown-it 12.3.2, whose inline tokenizer never resets `ok` at `maxNesting`, so 101 unclosed inline tags hang the
+  process; 0.5.14 (markdown-it 15.0.1) fixes it; nesting past 100 is still silently dropped in 0.5.14, and
+  `'{%'.repeat(n)` is quadratic in it (40 KB in about 5 s). Done: 0.5.14 pinned in Marquise and Rivière; a hostile
+  group with time budgets run in a killable child process, deep nesting and the 55 KB input expecting
+  `content-too-large`. refrakt's bump waits until code is built, at the user's choice. Open: the nesting limit (100
+  assumed; the review suggests 32), where `content-too-large` is reported, inline-tag depth counting, the quadratic
+  input, and the review's five changes.
 
 **The outside review** (section 21)
 
