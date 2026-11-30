@@ -4778,6 +4778,17 @@ one by one, then the mechanical fixes in one pass)
   a recognised shape holds nested instances, so views reach statuses inside bodies; (5) a link to a missing file
   is `link-unresolved`, `ref-unresolved` only for typed references and `{% ref %}`. On the site, read in place:
   24 pages, 80 terms, 341 statuses (34 nested), 99 rows, 359 page links resolving, two links to a folder left.
+- Q88. The second Rivière cold author. *Decided 2026-11-30* (Rivière's `references.md`, `corpus.md`,
+  `configuration.md`, `cli-and-mcp.md`, `integrations.md`, `queries.md`, `getting-started.md`, worked pages; Marquise's
+  `configuration.md`, `validation.md`, `site/`, `site-corpus-2/`; both suites): confirmed first, a link to a folder
+  resolves to its index page, else its directory entity, else `link-unresolved`; a refused symbol fragment on a link
+  is `link-unresolved`; tree order counts whole-page links in the index's lists and tables; a nested status's
+  `$container` is the status around it, `$container+` the page. Starting from the guide, a second author read about
+  830 lines of docs (against about 2,100; about 770 more of the throwaway runner, which lacks features), with no
+  broken links, every catalogue row resolving and 32 open or leaning points found across every page. Then: `--root`
+  and a loader `root`; a folder's index file takes the folder's id (`index` at a template's root); one name per
+  meaning (`@riviere-md/marquise#finding`, `finding-row`); one six-month stale threshold in examples; `shape:`
+  optional on a generated collection; a finding on a fileless entity prints its qualified id.
 
 **The outside review** (section 21)
 
