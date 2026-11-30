@@ -4768,6 +4768,16 @@ one by one, then the mechanical fixes in one pass)
   a typed reference to the generated findings, the inverse finding each its row; and, added by the agent and
   approved with the batch, the wider search for `ref-wrong-target` leaves out the entity holding the reference.
   Kept open: which shape `create` gives a new file in a list collection.
+- Q87. Rivière's guide and five decisions. *Decided 2026-11-30* (Rivière's `getting-started.md`, `corpus.md`,
+  `references.md`, `findings.md`, `queries.md`, `integrations.md`, `plugins.md`, `scope.md`, glossary, worked pages;
+  `conformance/`; Marquise's `site-corpus/`): a one-page guide, "Configuring your first corpus", written from the
+  cold author's diary and checked through the runner. Then: (1) a written form's `key` is a recognised record's
+  id, a clash `id-duplicate` fixed by a better key or a tag with an explicit id; records with no natural key take
+  `$address` ids, references to them `ref-unstable`; (2) no copied pages: files are read where they are and the
+  integration maps paths to URLs; (3) `tree` order from an index page's links (`tree-unlisted`); (4) a collection of
+  a recognised shape holds nested instances, so views reach statuses inside bodies; (5) a link to a missing file
+  is `link-unresolved`, `ref-unresolved` only for typed references and `{% ref %}`. On the site, read in place:
+  24 pages, 80 terms, 341 statuses (34 nested), 99 rows, 359 page links resolving, two links to a folder left.
 
 **The outside review** (section 21)
 
