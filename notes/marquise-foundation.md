@@ -4744,6 +4744,18 @@ one by one, then the mechanical fixes in one pass)
   point reached, revising the 2026-11-28 rule inside groups. The real docs surfaced two catalogue rows with prose
   severities and a lead-in one letter from `Leaning`, all fixed. The site now reads 336 statuses (158 dated, 7
   revised), 99 finding rows and the prior-art lists, with only the acknowledged overlap as a finding.
+- Q85. A docs lint, and Rivière's first cold author. *Decided 2026-11-30* (both repositories' `scripts/quality/
+  docs-lint/` and Quality workflows; Marquise's `site-corpus/`): instead of another consistency review, the checks the
+  first six reviews did by hand run on every push: links and anchors (across repositories with the token), the
+  finding catalogue (used, defined, one severity and one id per row), the status-marker forms (a fifth, `(date;
+  revised date)`, added to the legend), and the size tables' layout and totals (a full count is not mechanical);
+  coverage of decided sections by cases and glossary gaps are reported, never failing. It found and fixed 11
+  undocumented finding ids and about 30 marker forms. Quality CI now installs each spike's dependencies. A first
+  cold author for Rivière configured the docs site's corpus (39 lines, 7 collections, 9 views) after reading about
+  2,100 lines: real value (333 links checked, backlinks, where-used for all 99 findings, a real id clash between two
+  glossary terms, views of open and leaning pages), a cost too high, and a contradiction in `shape:`; its proposals
+  (settle `shape:`, paths' base, the `marquise` generator's options, ids for recognised records, a checked catalogue,
+  copied pages, a one-page guide) await decision.
 
 **The outside review** (section 21)
 
