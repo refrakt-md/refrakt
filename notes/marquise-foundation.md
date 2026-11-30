@@ -4721,6 +4721,15 @@ one by one, then the mechanical fixes in one pass)
   rebuild on 100 edits; tree and closure reused) is decided and built when a consumer reaches that size; rules and
   computed values stay fully recomputed; phase-1 levers at 50,000 noted. Mentions dominate resolution, one more
   reason inferred mentions stay opt-in.
+- Q83. The write-path spike. *Decided 2026-11-30* (Marquise's `writing.md`, `syntax.md`, `scope.md`, `findings.md`,
+  glossary; `spikes/write-path/`): over 1,421 refrakt documents, 42,760 edits in 25 kinds, 97.8% written and
+  verified, 1.2% of single operations refused; the locator found 98.3% of nodes, 99.0% of attributes and every
+  frontmatter key, missing only in 10 files with Markdoc syntax errors, and the two parsers never disagreed on
+  well-formed content; verification caught 299 edits that would have been written wrong, 95% neighbour effects.
+  Decided: the neighbours rule (`write-neighbour-changed`, refused, never repaired, with a fix making the intent
+  explicit); `write-overlap` by address; verification once per batch, a failed batch refused whole; two pairing
+  refinements and a corrected table-cell note in `syntax.md`; the addresses exit test passes for structural
+  addresses, field addresses and the JSON Pointer and Standard Schema agreement staying open; step 4 run.
 
 **The outside review** (section 21)
 
