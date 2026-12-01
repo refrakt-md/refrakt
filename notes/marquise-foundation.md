@@ -4812,6 +4812,22 @@ one by one, then the mechanical fixes in one pass)
   line belongs to a node, the frontmatter, a comment or a finding, or a run of such lines is `content-dropped`,
   always on, at line granularity; a case with the scan off shows the two defences are independent. 1,469 real
   documents pass.
+- Q91. The threat model's other changes. *Decided 2026-12-01* (both repositories' docs, findings and suites):
+  (1) identity and Unicode: one id allowlist for every id and key, stored NFC, `id-invalid`, `id-confusable` by UTS
+  #39 skeleton or case fold, `__proto__`, `constructor` and `prototype` refused on every path through `readData`,
+  undeclared attributes dropped, annotation ids not in the `mq-` namespace, the slug rule NFKC, case fold, keep
+  letters, marks and digits, final NFC, `text-invisible-character`, claims read by visible text, `value-confusable`;
+  (2) Rivière's state outside the working tree (git or OS state directory, `state-in-tree`), recovery only on writes,
+  stale locks, every path bounded (`path-outside-root`, `path-collision`), cache keys covering plugin code, the cache
+  trusted as the machine; (3) `apply` judges effects (second release): recompiled from operations
+  (`changeset-tampered`), server-held changeset handles over MCP, policy on the structural diff, `review` as its own
+  effect with attribution enforced (`review-misattributed`), verification across the document and the corpus
+  (`write-side-effect`), rebase re-checking everything; (4) every conditional branch validated, `conditional`
+  members, `contentValues` in cache keys; CEL metered by steps and result size; review markers 16 hex characters a
+  half, both halves deciding, `review-weak`, no formatting-only proof where indentation means something; content
+  marked as data in every tool output, finding messages quoting content only through `quote`, fixes classed `safe`
+  or `suggestion`. The real docs surfaced nothing new. Not runnable yet: policy, changesets, CEL and the lock, since
+  the throwaway runners do not model them.
 
 **The outside review** (section 21)
 
