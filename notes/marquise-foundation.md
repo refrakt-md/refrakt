@@ -4801,6 +4801,17 @@ one by one, then the mechanical fixes in one pass)
   `content-too-large`. refrakt's bump waits until code is built, at the user's choice. Open: the nesting limit (100
   assumed; the review suggests 32), where `content-too-large` is reported, inline-tag depth counting, the quadratic
   input, and the review's five changes.
+- Q90. The parser guard and the coverage check. *Decided 2026-11-30 and 2026-12-01* (Marquise's `syntax.md`,
+  `trust.md`, `validation.md`, `findings.md`, `configuration.md`, `scope.md`, glossary; `conformance/hostile/`):
+  Marquise treats its parser as untrusted input handling: a linear scan before parsing enforces nesting (32 by
+  default, every container counting, a list item two levels as the parser counts them, a hard bound of 90), size
+  (1 MB, 256 KB recommended untrusted), 256 tag openers per block, 1,000-character delimiter runs and 10,000 items per
+  list; tags inside code are not counted; over a limit the document is refused whole with `content-too-large` at its
+  root; a parser throw is `syntax-invalid` on line 1; limits may be raised in trusted mode up to their bound
+  (`config-limit-invalid` above it); parser upgrades must pass the hostile group. The coverage check: every non-blank
+  line belongs to a node, the frontmatter, a comment or a finding, or a run of such lines is `content-dropped`,
+  always on, at line granularity; a case with the scan off shows the two defences are independent. 1,469 real
+  documents pass.
 
 **The outside review** (section 21)
 
