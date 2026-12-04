@@ -1,0 +1,25 @@
+{
+  "name": "spike-marquise-comark",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "resolve": "tsx src/run.ts content/home.md content/broken.md content/explicit.md",
+    "types": "tsx src/types-gen.ts",
+    "render": "tsx src/render.tsx",
+    "stream": "tsx src/stream.ts",
+    "markdoc": "tsx src/markdoc-front.tsx",
+    "hostile": "tsx src/hostile.tsx",
+    "slots": "tsx src/slots-test.ts && tsx src/slots-template.ts",
+    "forms": "tsx src/write-template.ts"
+  },
+  "dependencies": {
+    "@comark/html": "0.9.2",
+    "@comark/react": "0.9.2",
+    "@markdoc/markdoc": "0.5.10",
+    "comark": "0.9.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tsx": "4.23.15",
+    "yaml": "2.9.1"
+  }
+}
