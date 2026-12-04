@@ -4828,6 +4828,16 @@ one by one, then the mechanical fixes in one pass)
   marked as data in every tool output, finding messages quoting content only through `quote`, fixes classed `safe`
   or `suggestion`. The real docs surfaced nothing new. Not runnable yet: policy, changesets, CEL and the lock, since
   the throwaway runners do not model them.
+- Q92. Where Marquise is built, and refrakt's role. *Decided 2026-12-04* (refrakt's ADR-050; SPEC-199's notes;
+  Marquise's and Rivière's `scope.md`): Marquise is built in its own repository to its docs and conformance suite,
+  not in refrakt first and extracted, since the docs, the suite and the gates now do what the lab did, and building
+  there meant building twice and patching refrakt for compatibility. Refrakt becomes a **corpus** (its runes as
+  shape files, its site content and `plan/` read in Marquise's and Rivière's CI from a pinned commit) and a
+  **donor** (ideas rewritten with conformance cases, not extracted). Refrakt work is paused, including the
+  composition staging, v0.50.0's remaining items and the Markdoc bump, until a reason to resume is found. No outside
+  users, so no migration path is owed. How refrakt ends stays open; once Marquise is stable, refrakt points new users
+  to it. 1.0's consumers are Rivière and the docs site, not refrakt; Rivière's second release builds plan's tooling
+  in its own repository over refrakt's `plan/`. A roadmap to 1.0 is kept in Marquise's repository (`ROADMAP.md`).
 
 **The outside review** (section 21)
 

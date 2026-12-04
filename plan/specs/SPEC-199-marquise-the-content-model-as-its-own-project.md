@@ -90,6 +90,12 @@ props on the other.
 
 ## Marquise is the stable product; refrakt is the lab
 
+> **Superseded in part 2026-12-04** by {% ref "ADR-050" /%}: Marquise is built in its own repository to its
+> docs and conformance suite, not in refrakt first. Refrakt is a corpus (its runes, content and plan read in
+> Marquise's and Rivière's CI) and a donor (ideas rewritten, not extracted), and refrakt work is paused. The
+> graduation rule below no longer applies; the rest of this section (semver from 1.0, public hooks, saying no)
+> stands.
+
 *Recorded 2026-11-12.* Refrakt has grown in many directions at once (themes, a design language,
 a large rune library, plan tooling, site features, editor), which is why a 1.0 has been hard to
 reach. Marquise is not only a smaller package: it is where stability lives.
@@ -518,6 +524,11 @@ contract), pins version ranges, runs a contract test against Comark on every upg
 risk. The fallback is refrakt's generic renderers.
 
 ## Order
+
+> **Revised 2026-12-04** by {% ref "ADR-050" /%}: steps 1 and 2 become one, the read path built in
+> `marquise-md/marquise` and measured against refrakt's content as a corpus; refrakt does not switch to depend
+> on it. Rivière's second release builds plan's tooling in Rivière's repository, over refrakt's `plan/`.
+> Marquise's own roadmap (`ROADMAP.md` in its repository) now holds the order and releases.
 
 *Revised 2026-11-19* (decision 4, and X1 and X2 in the notes). Earlier (2026-11-12) the order kept
 everything inside the monorepo until a 1.0 moved out; now Marquise leaves early as 0.x, and 1.0 waits for
